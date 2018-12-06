@@ -1,1 +1,1 @@
-asdf
+SSID er 'Fyrirtækji' og passwordið er 'password'
