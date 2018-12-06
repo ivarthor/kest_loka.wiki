@@ -1,0 +1,1 @@
+setti upp DHCP server sem gefur private ip tölu til routerana og þeir síðan gefa öllum tölvunum public ip tölu.
