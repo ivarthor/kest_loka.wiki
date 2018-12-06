@@ -1,0 +1,5 @@
+s_ISP = 'cisco1'
+R_ISP = 'cisco2'
+SW_1 = 'cisco3'
+F_sw1 = 'cisco4'
+F_sw2 = 'cisco5'
