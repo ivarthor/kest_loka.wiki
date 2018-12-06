@@ -1,0 +1,1 @@
+bætti ssh á alla switcha
